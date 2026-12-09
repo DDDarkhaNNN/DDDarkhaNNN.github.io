@@ -3,6 +3,7 @@ const translations = {
     "nav.about": "About",
     "nav.projects": "Projects",
     "nav.skills": "Skills",
+    "nav.certificates": "Certificates",
     "nav.contact": "Contact",
     "hero.status": "Information Systems @ ATU · Almaty, Kazakhstan",
     "hero.greeting": "Hi, I'm",
@@ -11,6 +12,7 @@ const translations = {
     "hero.ctaProjects": "Explore Projects",
     "hero.ctaContact": "Get in Touch",
     "metrics.projects": "Featured Projects",
+    "metrics.certs": "Huawei ICT & AI-SANA Certs",
     "metrics.stack": "Core Engineering Stack",
     "metrics.location": "Based in Kazakhstan",
     "about.kicker": "01 · ABOUT",
@@ -55,7 +57,26 @@ const translations = {
     "skills.frameworks": "Frameworks & Libraries",
     "skills.mobileDb": "Mobile & Databases",
     "skills.tools": "Tools & Workflow",
-    "contact.kicker": "04 · CONTACT",
+    "certs.kicker": "04 · CERTIFICATES",
+    "certs.title": "Certifications & university credentials",
+    "certs.view": "View ↗",
+    "certs.openPdf": "Open PDF ↗",
+    "certs.downloadPdf": "Open official PDF ↗",
+    "c1.desc":
+      "Completed Huawei ICT Academy study and examination covering core AI principles, machine learning algorithms, and practical applications.",
+    "c2.issuer": "AI-SANA · MSHE Kazakhstan",
+    "c2.title":
+      "AI-SANA (Stage 2): Intelligent Technologies & Entrepreneurial Thinking",
+    "c2.sub": "Intelligent Technologies & Entrepreneurial Thinking",
+    "c2.desc":
+      "Completed the 135-academic-hour national AI and tech entrepreneurship program endorsed by the Ministry of Science and Higher Education of Kazakhstan.",
+    "c3.desc":
+      "Completed Huawei HCIA-Datacom networking fundamentals, IP routing, switching, network security, and enterprise data communication protocols.",
+    "c4.desc":
+      "Hands-on laboratory training and exam in configuring network topologies, protocols, and diagnostic experiments.",
+    "c5.desc":
+      "Foundational course and assessment on artificial intelligence concepts, neural networks, and modern AI industry ecosystems.",
+    "contact.kicker": "05 · CONTACT",
     "contact.title": "Let's build something together",
     "contact.desc":
       "Open to software engineering internships, collaborative university or open-source projects, and full-stack web or Android opportunities.",
@@ -67,6 +88,7 @@ const translations = {
     "nav.about": "Мен туралы",
     "nav.projects": "Жобалар",
     "nav.skills": "Дағдылар",
+    "nav.certificates": "Сертификаттар",
     "nav.contact": "Байланыс",
     "hero.status": "Ақпараттық жүйелер @ АТУ · Алматы, Қазақстан",
     "hero.greeting": "Сәлем, мен —",
@@ -75,6 +97,7 @@ const translations = {
     "hero.ctaProjects": "Жобаларды көру",
     "hero.ctaContact": "Байланысу",
     "metrics.projects": "Негізгі жобалар",
+    "metrics.certs": "Huawei ICT & AI-SANA сертификаттары",
     "metrics.stack": "Негізгі стек",
     "metrics.location": "Қазақстан",
     "about.kicker": "01 · МЕН ТУРАЛЫ",
@@ -119,7 +142,26 @@ const translations = {
     "skills.frameworks": "Фреймворктер мен кітапханалар",
     "skills.mobileDb": "Мобильді және дерекқорлар",
     "skills.tools": "Құралдар мен орта",
-    "contact.kicker": "04 · БАЙЛАНЫС",
+    "certs.kicker": "04 · СЕРТИФИКАТТАР",
+    "certs.title": "Сертификаттар мен жетістіктер",
+    "certs.view": "Көру ↗",
+    "certs.openPdf": "PDF ашу ↗",
+    "certs.downloadPdf": "Ресми PDF ашу ↗",
+    "c1.desc":
+      "Huawei ICT Academy бағдарламасы бойынша жасанды интеллект негіздері, машиналық оқыту алгоритмдері және практикалық қолдану курсынан өтіп, емтихан тапсырдым.",
+    "c2.issuer": "AI-SANA · ҚР ҒЖБМ",
+    "c2.title":
+      "AI-SANA (2-кезең): «Интеллектуалды технологиялар және кәсіпкерлік ойлау»",
+    "c2.sub": "Интеллектуалды технологиялар және кәсіпкерлік ойлау",
+    "c2.desc":
+      "ҚР Ғылым және жоғары білім министрлігі, Qazaqstan Halqyna, Ғылым қоры, Zemex және Platonus қолдауымен 135 академиялық сағаттық бағдарламаны сәтті аяқтадым.",
+    "c3.desc":
+      "Huawei HCIA-Datacom курсы бойынша желілік технологиялар, IP-маршрутизация, коммутация және деректер алмасу хаттамаларын меңгердім.",
+    "c4.desc":
+      "Компьютерлік желілер топологиясын баптау, хаттамалармен жұмыс және зертханалық эксперименттер бойынша Huawei ICT Academy курсы.",
+    "c5.desc":
+      "Жасанды интеллект негіздері, нейрондық желілер және заманауи AI технологиялары бойынша Huawei Talent курсы.",
+    "contact.kicker": "05 · БАЙЛАНЫС",
     "contact.title": "Бірге жоба жасайық",
     "contact.desc":
       "Бағдарламалық әзірлеу бойынша тағылымдамаларға, бірлескен жобаларға және full-stack веб немесе Android ұсыныстарына ашықпын.",
@@ -131,6 +173,7 @@ const translations = {
     "nav.about": "Обо мне",
     "nav.projects": "Проекты",
     "nav.skills": "Навыки",
+    "nav.certificates": "Сертификаты",
     "nav.contact": "Контакты",
     "hero.status": "Информационные системы @ АТУ · Алматы, Казахстан",
     "hero.greeting": "Привет, я",
@@ -139,6 +182,7 @@ const translations = {
     "hero.ctaProjects": "Смотреть проекты",
     "hero.ctaContact": "Связаться",
     "metrics.projects": "Ключевых проектов",
+    "metrics.certs": "Сертификатов Huawei & AI-SANA",
     "metrics.stack": "Основной стек",
     "metrics.location": "Казахстан",
     "about.kicker": "01 · ОБО МНЕ",
@@ -183,7 +227,26 @@ const translations = {
     "skills.frameworks": "Фреймворки и библиотеки",
     "skills.mobileDb": "Мобильные и базы данных",
     "skills.tools": "Инструменты и процессы",
-    "contact.kicker": "04 · КОНТАКТЫ",
+    "certs.kicker": "04 · СЕРТИФИКАТЫ",
+    "certs.title": "Сертификаты и достижения",
+    "certs.view": "Открыть ↗",
+    "certs.openPdf": "Открыть PDF ↗",
+    "certs.downloadPdf": "Открыть официальный PDF ↗",
+    "c1.desc":
+      "Успешно прошёл обучение и экзамен Huawei ICT Academy по принципам искусственного интеллекта, машинному обучению и практическим кейсам.",
+    "c2.issuer": "AI-SANA · МНВО РК",
+    "c2.title":
+      "AI-SANA (2-й этап): «Интеллектуальные технологии и предпринимательское мышление»",
+    "c2.sub": "Интеллектуальные технологии и предпринимательское мышление",
+    "c2.desc":
+      "Успешно завершил национальную программу объёмом 135 академических часов при поддержке МНВО РК, Qazaqstan Halqyna, Фонда науки, Zemex и Platonus.",
+    "c3.desc":
+      "Курс Huawei HCIA-Datacom по основам корпоративных сетей, IP-маршрутизации, коммутации и сетевой безопасности.",
+    "c4.desc":
+      "Практический лабораторный курс и экзамен по настройке сетевых топологий и протоколов компьютерных сетей.",
+    "c5.desc":
+      "Базовый курс Huawei Talent по концепциям искусственного интеллекта и современным AI-экосистемам.",
+    "contact.kicker": "05 · КОНТАКТЫ",
     "contact.title": "Давайте создадим что-то вместе",
     "contact.desc":
       "Открыт к стажировкам, командным проектам и предложениям по full-stack веб- или Android-разработке.",
@@ -274,6 +337,43 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
+
+  // Certificate Lightbox
+  const lightbox = document.getElementById("certLightbox");
+  const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  const lightboxClose = document.getElementById("lightboxClose");
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove("open");
+    lightbox.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll("[data-cert-img]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (!lightbox || !lightboxImg || !lightboxCaption) return;
+      lightboxImg.src = btn.getAttribute("data-cert-img") || "";
+      lightboxImg.alt = btn.getAttribute("data-cert-title") || "Certificate";
+      lightboxCaption.textContent = btn.getAttribute("data-cert-title") || "";
+      lightbox.classList.add("open");
+      lightbox.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+  if (lightboxClose) {
+    lightboxClose.addEventListener("click", closeLightbox);
+  }
+  if (lightbox) {
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeLightbox();
+  });
 
   // Scroll reveal
   const reveals = document.querySelectorAll(".reveal");

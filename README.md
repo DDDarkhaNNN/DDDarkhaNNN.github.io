@@ -7,6 +7,7 @@ Clean, lightweight personal developer portfolio hosted on **GitHub Pages** at [h
 - **Clean Light Minimalist** design (`#FAF9F6` warm background, `#1D4ED8` cobalt accent, responsive grid layout)
 - **Trilingual switcher (`EN / KZ / RU`)** for international and local audiences
 - **Interactive project filtering** across Web, Python, and Mobile categories
+- **University Certificates gallery** with full-screen lightbox viewer (Huawei ICT Academy, Huawei Talent & AI-SANA 135h PDF)
 - **Zero build dependencies** — pure semantic HTML5, modern CSS3, and vanilla JavaScript
 
 ## Featured Projects
